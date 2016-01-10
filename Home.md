@@ -31,8 +31,3 @@ the minimum viable project: press the button and the LED will remain lit for
 
 ## Microcontroller Outputs
 * LED - pulled high through resistor to battery, P1.6 active low through micro
-
-# Software
-* Written/tested against CodeComposerStudio MSP430 v4.1.2
-* No special requirements for the project, so only the source is included (of 
-which there isn't much)
