@@ -18,6 +18,8 @@ power modes. In the interest of moving the project along, I'm starting with
 the minimum viable project: press the button and the LED will remain lit for 
 15 minutes.
 
+![Lighted Rainbow Dash](https://github.com/GabeFerencz/redash/wiki/photos/Lit.JPG)
+
 # Hardware
 * Rainbow Dash mold with battery case and mounted LED [reuse]
 * MSP430G2231 (Using the just the IC part from the Launchpad)
@@ -31,3 +33,7 @@ the minimum viable project: press the button and the LED will remain lit for
 
 ## Microcontroller Outputs
 * LED - pulled high through resistor to battery, P1.6 active low through micro
+
+![Top view of circuit](https://github.com/GabeFerencz/redash/wiki/photos/Top1.JPG)
+![Alternate top view of circuit](https://github.com/GabeFerencz/redash/wiki/photos/Top2.JPG)
+![Front view of circuit](https://github.com/GabeFerencz/redash/wiki/photos/Front.JPG)
